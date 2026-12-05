@@ -2,14 +2,11 @@
 
 # Enzo Antonio Valentim da Costa 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=620&lines=Desenvolvedor+Full+Stack+em+Forma%C3%A7%C3%A3o;Node.js+%E2%80%A2+React+%E2%80%A2+Java+%E2%80%A2+SQL;Etec+Philadelpho+Gouv%C3%AAa+Netto;Foco+em+Aplica%C3%A7%C3%B5es+Web+e+Solu%C3%A7%C3%B5es+Reais)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=650&lines=Desenvolvedor+Full+Stack;T%C3%A9cnico+em+Desenvolvimento+de+Sistemas;Node.js+%E2%80%A2+React+%E2%80%A2+Java+%E2%80%A2+SQL;Etec+Philadelpho+Gouv%C3%AAa+Netto)](https://git.io/typing-svg)
 
 <p align="center">
   <a href="https://github.com/EnzoCosta000" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://www.instagram.com/_enzodacosta/" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
@@ -22,14 +19,14 @@
 
 ### 👨🏻‍💻 Sobre Mim
 
-Sou estudante de **Desenvolvimento de Sistemas na Etec Philadelpho Gouvêa Netto** (São José do Rio Preto - SP), focado em desenvolvimento web e engenharia de software **Full Stack**.
+Sou **Técnico em Desenvolvimento de Sistemas** formado pela **Etec Philadelpho Gouvêa Netto** (São José do Rio Preto - SP), com foco em desenvolvimento web/mobile e engenharia de software **Full Stack**.
 
-Meu foco é construir aplicações funcionais, organizadas e escaláveis — conectando interfaces intuitivas a back-ends consistentes e bancos de dados bem estruturados. Busco sempre aplicar a tecnologia na resolução de gargalos e problemas reais de negócios.
+Meu objetivo é construir aplicações funcionais, organizadas e escaláveis — conectando interfaces intuitivas a back-ends consistentes e bancos de dados bem estruturados, sempre aplicando a tecnologia para resolver problemas reais.
 
-- 🎓 **Formação:** Técnico em Desenvolvimento de Sistemas — *Etec Philadelpho Gouvêa Netto*.
-- 💻 **Áreas de Interesse:** Desenvolvimento Web Full Stack, Arquitetura de Software e Modelagem de Dados.
-- ⚙️ **Práticas & Engenharia:** Estruturação em padrão MVC, persistência com ORM (Prisma), consumo de APIs e versionamento semântico com Git.
-- 🎯 **Objetivo:** Ingressar no mercado de tecnologia, colaborar com times ágeis e transformar conhecimento técnico em produtos de impacto.
+- 🎓 **Formação:** Técnico em Desenvolvimento de Sistemas — *Etec Philadelpho Gouvêa Netto* (Concluído).
+- 💻 **Áreas de Interesse:** Desenvolvimento Full Stack (Web & Mobile), Arquitetura de Software e Modelagem de Dados.
+- ⚙️ **Práticas & Engenharia:** Arquitetura em camadas / MVC, monorepos, persistência com ORM (Prisma), consumo de APIs REST e versionamento com Git.
+- 🎯 **Objetivo:** Atuar no mercado de tecnologia, colaborar com times ágeis e transformar conhecimento técnico em produtos de impacto.
 
 ---
 
@@ -37,8 +34,8 @@ Meu foco é construir aplicações funcionais, organizadas e escaláveis — con
 
 <div align="center">
 
-#### Front-end
-<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind" alt="Front-end" />
+#### Front-end & Mobile
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,bootstrap,tailwind" alt="Front-end" />
 
 <br/>
 
@@ -54,19 +51,50 @@ Meu foco é construir aplicações funcionais, organizadas e escaláveis — con
 
 ---
 
-### 💼 Projeto em Destaque
+### 🚀 Projetos em Destaque
 
-#### 🍻 **Bar do Cabeça — Sistema Integrado de Gestão Comercial**
+#### 🏋️ **Movi — Plataforma Fitness Full Stack** *(Destaque Principal)*
+> *Aplicação fitness estruturada em monorepo (`apps/api` e `apps/mobile`), unindo experiência mobile fluida a um back-end robusto com banco de dados relacional.*
+
+* **Visão Geral:** Ecossistema completo para acompanhamento de treinos, exercícios e evolução do usuário, com sincronização entre aplicativo mobile e API própria.
+* **Arquitetura:** Monorepo com workspaces separados para **API** e **Mobile**, scripts unificados de build, seed e migrações de banco de dados.
+* **Destaques Técnicos:**
+  - API dedicada com persistência via **Prisma ORM** (migrações, sincronização de exercícios e seeds).
+  - Aplicativo mobile integrado à API REST.
+  - Organização modular voltada para escalabilidade e manutenção contínua.
+
+---
+
+#### 🍻 **Bar do Cabeça — Sistema Integrado de Gestão Comercial (TCC)**
 > *Solução web desenvolvida como Trabalho de Conclusão de Curso (TCC), voltada para a digitalização e otimização operacional de um estabelecimento real.*
 
-* **Contexto & Desafio:** Substituir fluxos manuais e descentralizados (comandas em papel, controle de estoque físico e falta de conciliação financeira) por uma solução centralizada, ágil e livre de inconsistências.
-* **A Solução:** Uma plataforma web completa que integra ponto de venda (PDV), fluxo de caixa, controle de estoque em tempo real e relatórios operacionais para apoio à tomada de decisão.
+* **Contexto & Desafio:** Substituir fluxos manuais e descentralizados (comandas em papel, controle de estoque físico e falta de conciliação financeira) por uma solução centralizada e livre de inconsistências.
+* **A Solução:** Plataforma web que integra ponto de venda (PDV), fluxo de caixa, controle de estoque em tempo real e relatórios operacionais.
 * **Stack Utilizada:** `Node.js` • `Express` • `JavaScript` • `EJS` • `MariaDB / MySQL` • `Prisma ORM` • `Bootstrap`
-* **Competências Aplicadas:**
-  - Levantamento de requisitos e prototipação de telas (Figma).
-  - Modelagem relacional de banco de dados (MER/DER) e migrações.
-  - Implementação de regras de negócio no back-end com padrão MVC.
-  - Controle de versões e documentação técnica no GitHub.
+
+---
+
+### 📊 Histórico de Commits & Estatísticas
+
+<div align="center">
+
+<!-- Gráfico de atividade de commits -->
+<a href="https://github.com/EnzoCosta000">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=EnzoCosta000&theme=tokyo-night&hide_border=true&area=true" alt="Gráfico de Commits de EnzoCosta000" />
+</a>
+
+<br/>
+
+<!-- Calendário de contribuições (estilo GitHub) -->
+<img src="https://ghchart.rshah.org/2563EB/EnzoCosta000" alt="Histórico de Contribuições no GitHub" width="100%" />
+
+<br/><br/>
+
+<!-- Cards de estatísticas e sequência de commits -->
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=EnzoCosta000&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+<img height="170em" src="https://github-readme-streak-stats.herokuapp.com/?user=EnzoCosta000&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+</div>
 
 ---
 
@@ -74,17 +102,17 @@ Meu foco é construir aplicações funcionais, organizadas e escaláveis — con
 
 ```text
   ┌──────────────────────────────────────────────────────────┐
-  │                    ECOSSISTEMA WEB                       │
+  │                    ECOSSISTEMA FULL STACK                │
   └─────────────────────────────┬────────────────────────────┘
                                 │
          ┌──────────────────────┼──────────────────────┐
          ▼                      ▼                      ▼
-    FRONT-END               BACK-END             BANCO DE DADOS
+  FRONT-END / MOBILE        BACK-END             BANCO DE DADOS
   ┌──────────────┐       ┌──────────────┐       ┌──────────────┐
-  │ • HTML / CSS │       │ • Node.js    │       │ • MariaDB    │
-  │ • JavaScript │ ────► │ • Express    │ ────► │ • MySQL      │
-  │ • React      │       │ • EJS / Java │       │ • Prisma ORM │
-  │ • Bootstrap  │       └──────────────┘       └──────────────┘
+  │ • React      │       │ • Node.js    │       │ • MySQL      │
+  │ • TypeScript │ ────► │ • Express    │ ────► │ • MariaDB    │
+  │ • HTML / CSS │       │ • Java / EJS │       │ • Prisma ORM │
+  │ • Tailwind   │       └──────────────┘       └──────────────┘
   └──────────────┘              ▲
                                 │
                       ┌──────────────────┐
